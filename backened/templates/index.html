@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energy Saver ML Project</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#grab-to-snab">Grab to Snab</a></li>
+            <li><a href="#web-cam-video">Web Cam Video</a></li>
+            <li><a href="#saved-energy">Saved Energy Power</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="section home-section">
+        <div class="content-left">
+            <h1>Importance of Energy Saving via Machine Learning</h1>
+            <p>
+                This project automates energy conservation in college environments using machine learning algorithms.
+                By analyzing usage patterns, it optimizes power consumption in classrooms, labs, and common areas,
+                reducing waste and promoting sustainability.
+            </p>
+            <p>
+                Key benefits include lower electricity bills, reduced carbon footprint,
+                and educational value in AI applications for real-world problems.
+            </p>
+        </div>
+        <div class="content-right">
+            <img src="{{ url_for('static', filename='pro_illus.jpg') }}" alt="Project Illustration">
+        </div>
+    </section>
+
+    <!-- GRAB TO SNAB SECTION -->
+    <section id="grab-to-snab" class="section">
+        <h1>Grab to Snab: Project Media</h1>
+        <div class="media-container">
+            <div class="media-item">
+                <img src="https://via.placeholder.com/600x400?text=Project+Image+1" alt="Project Image 1">
+                <p>Caption for Image 1: Overview of the ML model.</p>
+            </div>
+
+            <div class="media-item">
+                <video controls>
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p>Caption for Video 1: Demonstration of energy monitoring.</p>
+            </div>
+
+            <div class="media-item">
+                <img src="https://via.placeholder.com/600x400?text=Project+Image+2" alt="Project Image 2">
+                <p>Caption for Image 2: Hardware setup.</p>
+            </div>
+
+            <div class="media-item">
+                <video controls>
+                    <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p>Caption for Video 2: Real-time optimization.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- WEB CAM SECTION -->
+    <section id="web-cam-video" class="section">
+        <div class="content-left">
+            <h2>My Live Camera</h2>
+            <video id="webcam" autoplay playsinline width="640" height="480"></video>
+        </div>
+    </section>
+
+    <!-- SAVED ENERGY SECTION -->
+    <section id="saved-energy" class="section">
+        <h1>Saved Energy Power</h1>
+
+        <div class="power-comparison">
+            <div class="before">
+                <h2>Power Consumed Before Application</h2>
+                <p>Example: 500 kWh per month</p>
+            </div>
+
+            <div class="after">
+                <h2>Power Consumed After Application</h2>
+                <p>Example: 300 kWh per month (40% savings)</p>
+            </div>
+        </div>
+
+        <div class="pros-cons">
+            <div class="cons">
+                <h2>Cons</h2>
+                <div class="item">Initial setup costs for sensors and hardware.</div>
+                <div class="item">Dependency on accurate data for ML predictions.</div>
+                <div class="item">Potential privacy concerns with usage monitoring.</div>
+                <div class="item">Maintenance required for ML models over time.</div>
+            </div>
+
+            <div class="pros">
+                <h2>Pros</h2>
+                <div class="item">Significant energy and cost savings.</div>
+                <div class="item">Environmental benefits through reduced emissions.</div>
+                <div class="item">Scalable to larger institutions.</div>
+                <div class="item">Educational tool for students in AI and sustainability.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+        <h1>Contact Us</h1>
+        <form class="contact-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+
+        <p>Our Details: [Fill in your team name, email, phone, etc. here]</p>
+    </section>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

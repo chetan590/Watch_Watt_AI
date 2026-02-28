@@ -7,7 +7,7 @@ app = Flask(__name__)
 # Load YOLO model
 model = YOLO("yolov8n.pt")  # nano model (fast)
 
-camera = cv2.VideoCapture(0)
+camera = cv2.VideoCapture(1)
 
 def generate_frames():
     while True:
