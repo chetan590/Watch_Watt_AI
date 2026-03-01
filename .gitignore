@@ -1,0 +1,16 @@
+# Virtual environment
+virtual/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model weights
+*.pt
+
+# VS Code
+.vscode/
+
+# Environment file
+.env
