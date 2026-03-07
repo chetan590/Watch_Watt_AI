@@ -8,6 +8,10 @@
 </head>
 <body>
 
+    <div class="site-header">
+    <h1 class="project-title">⚡ WatchWatt AI</h1>
+    </div>
+
     <nav class="navbar">
         <ul>
             <li><a href="#home">Home</a></li>
@@ -59,13 +63,6 @@
                 <p>Caption for Image 2: Hardware setup.</p>
             </div>
 
-            <div class="media-item">
-                <video controls>
-                    <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
-                </video>
-                <p>Caption for Video 2: Real-time optimization.</p>
-            </div>
         </div>
     </section>
 
@@ -74,6 +71,13 @@
         <div class="content-left">
             <h2>My Live Camera</h2>
             <video id="webcam" autoplay playsinline width="640" height="480"></video>
+            <!-- <img
+            src="https://keira-sterculiaceous-galen.ngrok-free.dev/video"
+            width="640"
+            height="480"
+            alt="Live YOLO Stream"
+            style="border: 2px solid black;"
+            /> -->
         </div>
     </section>
 
@@ -82,17 +86,67 @@
         <h1>Saved Energy Power</h1>
 
         <div class="power-comparison">
-            <div class="before">
-                <h2>Power Consumed Before Application</h2>
-                <p>Example: 500 kWh per month</p>
-            </div>
+    <div class="before">
+        <h2>Power Consumed Before Application</h2>
+        <p>Example: 500 kWh per month</p>
+    </div>
 
-            <div class="after">
-                <h2>Power Consumed After Application</h2>
-                <p>Example: 300 kWh per month (40% savings)</p>
+    <div class="after">
+        <h2>Power Consumed After Application</h2>
+        <p>Example: 300 kWh per month (40% savings)</p>
+    </div>
+</div>
+
+<!-- LeetCode-style progress bar -->
+<div class="progress-wrapper">
+    <div class="progress-circles">
+
+        <div class="circle-box">
+            <svg viewBox="0 0 100 100">
+                <circle class="track" cx="50" cy="50" r="40"/>
+                <circle class="fill-red" cx="50" cy="50" r="40" stroke-dasharray="251.2" stroke-dashoffset="100"/>
+            </svg>
+            <div class="circle-label">
+                <span class="circle-number" style="color:#EF5350;">500</span>
+                <span class="circle-sub">kWh Before</span>
             </div>
         </div>
 
+        <div class="circle-box">
+            <svg viewBox="0 0 100 100">
+                <circle class="track" cx="50" cy="50" r="40"/>
+                <circle class="fill-green" cx="50" cy="50" r="40" stroke-dasharray="251.2" stroke-dashoffset="150"/>
+            </svg>
+            <div class="circle-label">
+                <span class="circle-number" style="color:#66BB6A;">300</span>
+                <span class="circle-sub">kWh After</span>
+            </div>
+        </div>
+
+        <div class="circle-box">
+            <svg viewBox="0 0 100 100">
+                <circle class="track" cx="50" cy="50" r="40"/>
+                <circle class="fill-yellow" cx="50" cy="50" r="40" stroke-dasharray="251.2" stroke-dashoffset="150"/>
+            </svg>
+            <div class="circle-label">
+                <span class="circle-number" style="color:#ffeb3b;">200</span>
+                <span class="circle-sub">kWh Saved</span>
+            </div>
+        </div>
+
+        <div class="circle-box">
+            <svg viewBox="0 0 100 100">
+                <circle class="track" cx="50" cy="50" r="40"/>
+                <circle class="fill-blue" cx="50" cy="50" r="40" stroke-dasharray="251.2" stroke-dashoffset="150"/>
+            </svg>
+            <div class="circle-label">
+                <span class="circle-number" style="color:#42A5F5;">40%</span>
+                <span class="circle-sub">Efficiency</span>
+            </div>
+        </div>
+
+    </div>
+</div>
         <div class="pros-cons">
             <div class="cons">
                 <h2>Cons</h2>
